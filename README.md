@@ -4,6 +4,7 @@
 [![CI](https://github.com/makerradar-io/makerradar-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/makerradar-io/makerradar-cli/actions/workflows/ci.yml)
 [![MCP server](https://img.shields.io/badge/MCP-io.makerradar%2Fmcp-blue)](https://makerradar.io/mcp)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![makerradar-io/makerradar-cli MCP server](https://glama.ai/mcp/servers/makerradar-io/makerradar-cli/badges/score.svg)](https://glama.ai/mcp/servers/makerradar-io/makerradar-cli)
 
 The official command-line client for [MakerRadar](https://makerradar.io), the launch platform and
 product directory. Search the directory, follow the weekly launch board, draft a listing for your
