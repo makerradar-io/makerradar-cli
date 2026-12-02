@@ -23,6 +23,11 @@ MakerRadar runs the same checks on every listing it publishes. The free tools ru
 - "What does ChatGPT see on my page", "is my content rendered with JavaScript": `read_page_as_markdown` — the page as Markdown.
 - "Write me an llms.txt" / "is my llms.txt valid": `check_llms_txt` — it checks the file and always returns a draft built from the homepage.
 - "Can AI agents use my site", MCP server card, OpenAPI, API catalog, agent skills: `check_agent_readiness`.
+- "Do I have a privacy policy / terms / cookie banner", GDPR basics before launch: `check_legal_pages` — which legal pages the site links, how recently they were updated, and the consent tool it loads.
+- "Is my pricing page clear", "will Google read my prices": `check_pricing_page` — whether it's linked, the plans it shows, and whether the prices are in structured data.
+- "What's this app's App Store rating / when was it last updated", an iPhone or Mac app's price and seller: `lookup_app_store_app` with its App Store link (or the site that links it).
+- "Was my site on Hacker News", "how did my Show HN do": `check_hacker_news` — the stories that link the domain, the top one and when it was posted.
+- "Is this GitHub project maintained", a repo's stars, licence or latest release: `check_github_repo` with the repository URL (or the site that links it).
 - "Get this site's logo / favicon", "which icon will a directory show": `find_site_logo` — every declared icon with its real size, best first.
 - "What keywords should I target for <kind of product>": `generate_keyword_ideas` with a few words about what it is (not its name).
 - A domain's Domain Rating (backlink strength): `check_domain_rating` — needs an agent token; credit it as "Domain Rating by Ahrefs".
