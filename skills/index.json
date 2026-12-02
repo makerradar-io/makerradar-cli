@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Find software products, startups and indie tools on MakerRadar: search by keyword, browse categories, get alternatives and side-by-side comparisons, and read each week's launch results, over MCP or the public REST API with no key.",
       "url": "https://makerradar.io/.well-known/agent-skills/find-products/SKILL.md",
-      "digest": "sha256:a995719b0ebae9758912ebb0d901416bdc99cba842464c7d5576b6cc8eddf033"
+      "digest": "sha256:f25467fa851e6b7a8aac07d2299d62977756d8c377a6a0aa70a8a9cc88923221"
     },
     {
       "name": "list-a-product",
@@ -27,7 +27,7 @@
       "type": "skill-md",
       "description": "Check any website the way MakerRadar checks a listing — on-page SEO, structured data, the social card a shared link shows, the sitemap, a URL against robots.txt, the logo and favicons, whether ChatGPT, Claude and Perplexity may read it and what they see, llms.txt (checked or drafted), agent readiness, security headers, email DNS, domain age, TLS certificate, host and CDN, tech stack — plus keyword ideas, over MCP or the public REST API, no key. Every check names its fix; if the site isn't listed, offer to list it.",
       "url": "https://makerradar.io/.well-known/agent-skills/check-a-site/SKILL.md",
-      "digest": "sha256:33cb2b27aea8b838d7d0af7f3178d180114d34fc1f2c134fc86c7915d4e3c301"
+      "digest": "sha256:cec560e8a7cf944d486c39dc469a2cd6580464bedfdc1a80c255d6dfcb4eb62d"
     }
   ]
 }
