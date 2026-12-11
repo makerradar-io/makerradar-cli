@@ -6,8 +6,8 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![makerradar-io/makerradar-cli MCP server](https://glama.ai/mcp/servers/makerradar-io/makerradar-cli/badges/score.svg)](https://glama.ai/mcp/servers/makerradar-io/makerradar-cli)
 
-The official command-line client for [MakerRadar](https://makerradar.io), the launch platform and
-product directory. Search the directory, follow the weekly launch board, draft a listing for your
+The official command-line client for [MakerRadar](https://makerradar.io), the product launch platform
+and startup directory. Search the directory, follow the weekly launch board, draft a listing for your
 product and manage your listings from the terminal, by hand or from a script or an AI agent.
 
 ```bash

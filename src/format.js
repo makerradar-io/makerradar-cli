@@ -67,7 +67,13 @@ export function truncate(/** @type {string} */ text, /** @type {number} */ max) 
   return `${(space > max * 0.6 ? cut.slice(0, space) : cut).trimEnd()}…`;
 }
 
-const PRICING = { free: "Free", freemium: "Freemium", paid: "Paid", open_source: "Open source" };
+const PRICING = {
+  free: "Free",
+  freemium: "Freemium",
+  paid: "Paid",
+  open_source: "Open source",
+  unknown: "Not stated",
+};
 
 /** A pricing model as the site writes it. */
 export function pricingLabel(/** @type {string} */ model) {

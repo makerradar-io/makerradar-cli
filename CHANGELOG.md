@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- A listing whose pricing nobody has stated (the API's new `unknown` pricing model) prints
+  "Not stated", never a raw value or a guessed "Free".
+- The overview skill says what the REST API needs: reading takes no key, managing your own listings
+  takes a token.
+
 ## 0.5.0
 
 - `makerradar run <tool> [field=value …]`: the generators and calculators (`POST /v1/tools/{tool}`,
@@ -8,14 +15,12 @@
   the launch timeline, the quietest launch weeks and the founder calculators. Fields as
   `name=value` (a name given twice is a list; `true` / `false` are switches) or the body as JSON
   with `--data` (JSON, `@file`, `-`). What the tool built goes to stdout, its labels and remarks to
-  stderr. A bad slug, field or `--data` is exit 2 without a call. Release it once the API serves
-  those tools.
+  stderr. A bad slug, field or `--data` is exit 2 without a call.
 - `makerradar check` prints a report's table (the headings a page has, each link's rel, each
   response header), so the new page audits read whole in a terminal.
 - `makerradar perks`: what this week's launches can win — each place's rewards and the partner perks
   booked into it (a partner's offer labelled as its own words, unverified), and who's booked next.
-  Calls `getPerks` (`GET /v1/perks`); release it once the API serves that operation, since the
-  contract test checks the live document.
+  Calls `getPerks` (`GET /v1/perks`).
 - A token with spaces, line breaks or other characters a token never has (from `--token`,
   `MAKERRADAR_TOKEN` or the saved config) is refused up front (exit 2), naming where it came from but
   never echoing it; a network error never quotes the token either, in the CLI or `mcp serve`.
@@ -38,6 +43,8 @@
   and any input it ignored go to stderr. A wrong preset or signal is exit 2 without a call.
 - `makerradar check` also runs the new `redirect-checker` and `serp-preview` tools, and points to
   `makerradar robots` for the generator. `makerradar tools` says which command runs each tool.
+
+## 0.3.0
 
 - `makerradar check <url> [--tool <slug>]`: run any of the site's free tools (`POST /v1/tools/{tool}`)
   — on-page SEO by default — and print each check as GOOD / IMPROVE / FIX with its fix, then
