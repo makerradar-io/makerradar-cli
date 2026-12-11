@@ -17,7 +17,8 @@ labelled and never change a rank.
   button (OAuth), or `connect_account` → the person approves a code → `connect_account_finish`.
 - **CLI:** `npx makerradar <command>` — `search`, `product`, `alternatives`, `categories`,
   `launches`, `pricing`, `draft`, and with `login`: `whoami`, `listings`. `--json` everywhere.
-- **REST:** `https://api.makerradar.io/v1` (OpenAPI at `/v1/openapi.json`), read-only, no key.
+- **REST:** `https://api.makerradar.io/v1` (OpenAPI at `/v1/openapi.json`): reading needs no key; managing your own listings needs a
+  token (`makerradar login`).
 
 Docs: https://makerradar.io/mcp (MCP) · https://makerradar.io/cli (CLI) ·
 https://makerradar.io/developers (API).
